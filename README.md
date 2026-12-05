@@ -1,2 +1,10 @@
 # public-resources
 A centralized public repository for sharing reusable resources, documentation, guidelines, references, and selected materials across personal projects.
+
+## Contents
+
+| Folder | What |
+|---|---|
+| [etymology-rpg/](etymology-rpg/README.md) | Downloads for the etymology RPG game (debug APK: [etymology-rpg/apk](etymology-rpg/apk/README.md)) |
+
+Large binaries (over GitHub's 100MB file limit, such as APKs) are attached to this repository's Releases, and the folder README links to them.
